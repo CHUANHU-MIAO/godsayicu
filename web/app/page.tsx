@@ -12,6 +12,13 @@ export default function Home() {
       <h1 className="sr-only">一念归静 · 万理昭明 —— 中文术数文化学习平台</h1>
 
       <nav className={styles.topbar} aria-label="快捷入口">
+        <a
+          href="/zhishimingjian.html"
+          className={styles.accountLink}
+          title="知史明鉴 · 中国史与世界史"
+        >
+          历 史
+        </a>
         <Link href="/history" className={styles.accountLink}>
           记 录
         </Link>
